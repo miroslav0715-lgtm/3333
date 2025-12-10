@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сласти от Марии | Кондитерская</title>
+    <link rel="shortcut icon" href="img/cake.ico" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="img/logo.png" alt="Логотип">
+            <h1>Сласти от Марии</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#about">О кондитере</a></li>
+                <li><a href="#gallery">Десерты</a></li>
+                <li><a href="#video">Видео</a></li>
+                <li><a href="#recipes">Рецепты</a></li>
+                <li><a href="#order">Заказ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="slider-container">
+        <div class="slider">
+            <img src="img/slide1.jpg" alt="Торт" onclick="openFullscreenImage(this)">
+            <img src="img/slide2.jpg" alt="Макаруны" onclick="openFullscreenImage(this)">
+            <img src="img/slide3.jpg" alt="Пирожные" onclick="openFullscreenImage(this)">
+        </div>
+        <button class="prev-button">&lt;</button>
+        <button class="next-button">&gt;</button>
+    </div>
+
+    <section id="about">
+        <div class="container">
+            <h2>О кондитере</h2>
+            <div class="about-content">
+                <img src="img/confectioner.jpg" alt="Мария" class="about-img">
+                <div class="about-text">
+                    <p>Привет! Я Мария, профессиональный кондитер с 8-летним опытом. Моя страсть — создавать не только вкусные, но и красивые десерты, которые радуют глаз и душу.</p>
+                    <p>Использую только натуральные ингредиенты: бельгийский шоколад, французское масло, свежие ягоды и фрукты. Каждый десерт — маленькое произведение искусства.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery">
+        <h2>Наши десерты</h2>
+        <div class="dessert-gallery">
+            <div class="dessert"><img src="img/d1.jpg" alt="Торт Наполеон" onclick="openFullscreenImage(this)"><p>Торт "Наполеон"</p></div>
+            <div class="dessert"><img src="img/d2.jpg" alt="Красный бархат" onclick="openFullscreenImage(this)"><p>Красный бархат</p></div>
+            <div class="dessert"><img src="img/d3.jpg" alt="Макаруны" onclick="openFullscreenImage(this)"><p>Макаруны ассорти</p></div>
+            <div class="dessert"><img src="img/d4.jpg" alt="Чизкейк" onclick="openFullscreenImage(this)"><p>Чизкейк Нью-Йорк</p></div>
+        </div>
+    </section>
+
+    <section id="video">
+        <h2>Приготовление торта</h2>
+        <div class="video-container">
+            <video controls poster="img/video-preview.jpg">
+                <source src="video/cake-making.mp4" type="video/mp4">
+                Ваш браузер не поддерживает видео.
+            </video>
+            <p class="video-desc">Смотрите, как я готовлю торт "Красный бархат" с нуля</p>
+        </div>
+    </section>
+
+    <section id="recipes">
+        <h2>Простые рецепты</h2>
+        <div class="recipes-container">
+            <div class="recipe">
+                <h3>Шоколадные маффины</h3>
+                <ul>
+                    <li>Мука - 200 г</li>
+                    <li>Какао - 50 г</li>
+                    <li>Сахар - 150 г</li>
+                    <li>Яйца - 2 шт</li>
+                    <li>Молоко - 150 мл</li>
+                </ul>
+                <p class="recipe-steps">Смешайте сухие ингредиенты, добавьте яйца и молоко. Выпекайте 25 минут при 180°C.</p>
+            </div>
+            <div class="recipe">
+                <h3>Тирамису</h3>
+                <ul>
+                    <li>Сыр маскарпоне - 500 г</li>
+                    <li>Печенье савоярди - 200 г</li>
+                    <li>Кофе - 200 мл</li>
+                    <li>Яйца - 3 шт</li>
+                    <li>Сахар - 100 г</li>
+                </ul>
+                <p class="recipe-steps">Взбейте желтки с сахаром, добавьте маскарпоне. Соберите слоями с кофейным печеньем.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="order">
+        <h2>Заказ десертов</h2>
+        <form class="order-form" method="post">
+            <div class="form-group">
+                <label>Имя *</label>
+                <input type="text" name="name" required>
+            </div>
+            <div class="form-group">
+                <label>Телефон *</label>
+                <input type="tel" name="phone" required>
+            </div>
+            <div class="form-group">
+                <label>Выберите десерт</label>
+                <select name="dessert">
+                    <option value="cake">Торт (от 2000 ₽)</option>
+                    <option value="macarons">Макаруны (1200 ₽/12 шт)</option>
+                    <option value="cheesecake">Чизкейк (1800 ₽)</option>
+                    <option value="cupcakes">Капкейки (800 ₽/6 шт)</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Дата получения</label>
+                <input type="date" name="date">
+            </div>
+            <div class="form-group">
+                <label>Пожелания</label>
+                <textarea name="message" rows="4" placeholder="Напишите здесь особые пожелания..."></textarea>
+            </div>
+            <button type="submit" class="order-btn">Заказать</button>
+        </form>
+    </section>
+
+    <div id="fullscreen-container">
+        <span class="close-button" onclick="closeFullscreenImage()">&times;</span>
+        <img src="" alt="" id="fullscreen-image">
+    </div>
+
+    <button id="scrollToTopButton">↑</button>
+
+    <footer>
+        <div class="footer-content">
+            <div class="social-icons">
+                <a href="#"><img src="img/instagram.png" alt="Instagram"></a>
+                <a href="#"><img src="img/vk.png" alt="VK"></a>
+                <a href="#"><img src="img/whatsapp.png" alt="WhatsApp"></a>
+            </div>
+            <p>г. Москва, ул. Сладкая, 15 | Ежедневно 9:00-21:00</p>
+            <p>© 2023 Сласти от Марии. Все права защищены.</p>

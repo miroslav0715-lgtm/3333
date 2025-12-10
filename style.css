@@ -1,0 +1,187 @@
+/* Кондитерский сайт */
+body {
+    font-family: 'Cormorant Garamond', serif;
+    background: #fff9f5;
+    color: #5d4037;
+    margin: 0;
+}
+
+header {
+    background: linear-gradient(135deg, #ffccbc 0%, #ffab91 100%);
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: 3px solid #fff;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.logo h1 {
+    font-size: 2em;
+    color: #5d4037;
+    margin: 0;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #5d4037;
+    font-weight: 600;
+    padding: 8px 15px;
+    border-radius: 20px;
+    transition: all 0.3s;
+}
+
+nav a:hover {
+    background: #ff8a65;
+    color: white;
+}
+
+/* Слайдер */
+.slider-container {
+    width: 90%;
+    max-width: 1400px;
+    height: 500px;
+    margin: 40px auto;
+    border-radius: 20px;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+
+.slider {
+    display: flex;
+    height: 100%;
+    transition: transform 0.6s ease;
+}
+
+.slider img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.prev-button, .next-button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255, 138, 101, 0.8);
+    color: white;
+    border: none;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    font-size: 24px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.prev-button:hover, .next-button:hover {
+    background: rgba(93, 64, 55, 0.9);
+}
+
+.prev-button { left: 25px; }
+.next-button { right: 25px; }
+
+/* О кондитере */
+#about {
+    padding: 80px 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.about-content {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    margin-top: 40px;
+}
+
+.about-img {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 8px solid #ffccbc;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+.about-text {
+    flex: 1;
+    font-size: 1.2em;
+    line-height: 1.8;
+}
+
+/* Галерея десертов */
+#gallery {
+    padding: 60px 40px;
+    background: #fff;
+}
+
+.dessert-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.dessert {
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.dessert:hover {
+    transform: translateY(-10px);
+}
+
+.dessert img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 15px;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.dessert p {
+    margin-top: 15px;
+    font-weight: 600;
+    color: #5d4037;
+}
+
+/* Видео */
+#video {
+    padding: 80px 40px;
+    background: #fffbef;
+}
+
+.video-container {
+    max-width: 900px;
+    margin: 40px auto;
+    text-align: center;
+}
+
+video {
+    width: 100%;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
